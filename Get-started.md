@@ -165,7 +165,7 @@ listOf(title, subTitle)
     .sendToPlayground()
 ```
 
-_Make sure you select the `layout-playground-android` module in the toolbar_
+_Make sure you select the `ProcessingTest` module in the toolbar_
 
 You can now run the code by pressing the Play button or `CMD`+`SHIFT`+`W` on Mac OS.
 
