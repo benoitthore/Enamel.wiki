@@ -32,7 +32,7 @@ fun helloWorld(context: Context): EViewGroup = context.eViewGroup {
             backgroundColor = Color.RED
         }
         .withTag(TITLE) // Add a transition tag
-        .elayoutRef() // create layout reference
+        .eLayoutRef() // create layout reference
 
     val subTitle = context
         .textView {
@@ -42,7 +42,7 @@ fun helloWorld(context: Context): EViewGroup = context.eViewGroup {
             backgroundColor = Color.BLUE
             text = "Sub Title"
         }
-        .elayoutRef() // create layout reference
+        .eLayoutRef() // create layout reference
         .withTag(SUBTITLE) // Add a transition tag
 
     listOf(title, subTitle)
