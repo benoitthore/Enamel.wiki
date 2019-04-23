@@ -64,13 +64,13 @@ The last line is where the layout is actually created:
         .arranged(topRight) // Put to whole layout on the topLeft
 ```
 
-This means _Take title and subtitle, stack them on the bottom right of each other with a spacing of 16dp and put the whole thing on the top right corner_
+This means _Take title and subtitle, stack them at the bottom right of each other with a spacing of 16dp and put the whole thing on the top right corner_
 
-If you've used the native Android layout system, `stacked` means `LinearLayout`. When saying `bottomRight`, the "bottom" bit means "put the next layout at the bottom of the previous one" (orientation=vertical). And the "right" bit means to align them on the right (a bit like gravity).
+If you've used the native Android layout system, the `stacked()` function is like a `LinearLayout`. `bottomRight` means that each layout is placed on the bottom right corner of the previous one.
 
 If the previous paragraph doesn't make sense, try using instead `bottomLeft`, `topRight`, etc.
 
-`arranged(topRight)` is the equivalent of a FrameLayout with a TOP and RIGHT gravity.
+`arranged(topRight)` is the equivalent of a FrameLayout with a top right gravity.
 
 _If you write `arranged(topLeft)` the layout will stay on the top right, this is because by default an EStackLayout is "match_parent" by default. This can be fixed like so `.stacked(bottomRight, 16.dp).snugged().arranged(topLeft)`_
 
